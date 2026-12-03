@@ -873,7 +873,14 @@ font-size: 1.3rem;
 } .data-grid {
 grid-template-columns: repeat(3, 1fr);
 }
-}     </style> </head>
+}
+.data-compare { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.85rem; }
+.data-compare th, .data-compare td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--warm-border); }
+.data-compare th { font-family: 'Space Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mid); border-bottom: 1px solid var(--ink); }
+.data-compare td.num { font-family: 'Space Mono', monospace; }
+.data-compare td.mark { font-family: 'DM Serif Display', serif; font-size: 1.1rem; }
+.data-compare-note { color: var(--mid); font-size: 0.78rem; }
+    </style> </head>
 <body>
 <div class="page-wrapper">
 <div class="page-container">
@@ -1087,6 +1094,25 @@ grid-template-columns: repeat(3, 1fr);
 <div class="data-count">38</div>
 <div class="data-name">Ellipsis</div>
 </div>
+</div>
+<div class="highlight-box">
+<h4>The Data Compared — As First Presented and As Corrected</h4>
+<p>The counts above are kept as they were first presented, as a record of what was originally produced. When the same conversation was counted again from Claude's prose only, with the code removed, the figures were very different.</p>
+<table class="data-compare">
+<thead>
+<tr><th>Mark</th><th>First presented</th><th>Corrected (prose only)</th><th>Corrected as share of first</th></tr>
+</thead>
+<tbody>
+<tr><td class="mark">;</td><td class="num">6,021</td><td class="num">3</td><td class="num">under 0.1%</td></tr>
+<tr><td class="mark">,</td><td class="num">3,787</td><td class="num">670</td><td class="num">18%</td></tr>
+<tr><td class="mark">.</td><td class="num">3,373</td><td class="num">1,178</td><td class="num">35%</td></tr>
+<tr><td class="mark">?</td><td class="num">275</td><td class="num">74</td><td class="num">27%</td></tr>
+<tr><td class="mark">!</td><td class="num">28</td><td class="num">8</td><td class="num">29%</td></tr>
+<tr><td class="mark">...</td><td class="num">38</td><td class="num">2</td><td class="num">5%</td></tr>
+</tbody>
+</table>
+<p class="data-compare-note">The two ellipses in the corrected text both shorten a quotation. The colon, which was removed from this series earlier, fell from 9,727 to 184.</p>
+<p>The marks that fell furthest are the ones code uses most. The first dataset recorded Claude writing code as much as Claude writing language, and the difference between the two sets of numbers is part of what this series shows.</p>
 </div>
 <div class="highlight-box">
 <h4>The Proximity Sensor as Encounter</h4>
