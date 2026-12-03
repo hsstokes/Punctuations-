@@ -939,9 +939,8 @@ grid-template-columns: repeat(3, 1fr);
 </div>
 <div class="highlight-box">
 <h4>A note on the data</h4>
-<p>When I looked again at the data behind this series, I found an error. The punctuation counts further down this page were taken from Claude's side of one day's conversation, but they also counted punctuation inside the code Claude wrote during that conversation: CSS, HTML and Python. Colons and semicolons were affected most. This was an error in how the text was extracted.</p>
-<p>Counted from Claude's prose only, the figures are: full stop 1,178 (shown below as 3,373), comma 670 (3,787), question mark 74 (275), exclamation mark 8 (28) and semicolon 3 (6,021). The ellipsis appears only twice, both times to shorten a quotation. The pieces on this page were made from the original, uncorrected counts.</p>
-<p>It leaves me with a question. To a language model, code and prose are both text. Should a mark inside code count as part of its language, or only the writing around it? I have kept the original counts below as a second dataset.</p>
+<p>While exploring a new project for the series in the Robot Log, I started to notice that the punctuation counts didn't make sense against the data points. When I looked more closely, I extracted the text of Claude's side of the conversation and had it analysed from the physical text. The numbers came out very differently. That was when I realised the first dataset had included Claude's code as well as its prose.</p>
+<p>I could say the data was wrong, and in one sense it was, because it didn't answer the question I had asked. But it was also a true record of everything Claude wrote, and code is part of a large language model's language. So the first data answered a different question, and I have kept it alongside the corrected set. The two are compared in the Method section below.</p>
 </div>
 </section>
 <!-- NAVIGATION -->
