@@ -940,7 +940,21 @@ grid-template-columns: repeat(3, 1fr);
 <div class="highlight-box">
 <h4>A note on the data</h4>
 <p>While exploring a new project for the series in the Robot Log, I started to notice that the punctuation counts didn't make sense against the data points. When I looked more closely, I extracted the text of Claude's side of the conversation and had it analysed from the physical text. The numbers came out very differently. That was when I realised the first dataset had included Claude's code as well as its prose.</p>
-<p>I could say the data was wrong, and in one sense it was, because it didn't answer the question I had asked. But it was also a true record of everything Claude wrote, and code is part of a large language model's language. So the first data answered a different question, and I have kept it alongside the corrected set. The two are compared in the Method section below.</p>
+<p>I could say the data was wrong, and in one sense it was, because it didn't answer the question I had asked. But it was also a true record of everything Claude wrote, and code is part of a large language model's language. So the first data answered a different question, and I have kept it alongside the corrected set. The two are compared below.</p>
+<table class="data-compare">
+<thead>
+<tr><th>Mark</th><th>First presented</th><th>Corrected (prose only)</th><th>Corrected as share of first</th></tr>
+</thead>
+<tbody>
+<tr><td class="mark">;</td><td class="num">6,021</td><td class="num">3</td><td class="num">under 0.1%</td></tr>
+<tr><td class="mark">,</td><td class="num">3,787</td><td class="num">670</td><td class="num">18%</td></tr>
+<tr><td class="mark">.</td><td class="num">3,373</td><td class="num">1,178</td><td class="num">35%</td></tr>
+<tr><td class="mark">?</td><td class="num">275</td><td class="num">74</td><td class="num">27%</td></tr>
+<tr><td class="mark">!</td><td class="num">28</td><td class="num">8</td><td class="num">29%</td></tr>
+<tr><td class="mark">...</td><td class="num">38</td><td class="num">2</td><td class="num">5%</td></tr>
+</tbody>
+</table>
+<p class="data-compare-note">The two ellipses in the corrected text both shorten a quotation. The colon, which was removed from this series earlier, fell from 9,727 to 184.</p>
 </div>
 </section>
 <!-- NAVIGATION -->
@@ -1097,20 +1111,7 @@ grid-template-columns: repeat(3, 1fr);
 <div class="highlight-box">
 <h4>The Data Compared — As First Presented and As Corrected</h4>
 <p>The counts above are kept as they were first presented, as a record of what was originally produced. When the same conversation was counted again from Claude's prose only, with the code removed, the figures were very different.</p>
-<table class="data-compare">
-<thead>
-<tr><th>Mark</th><th>First presented</th><th>Corrected (prose only)</th><th>Corrected as share of first</th></tr>
-</thead>
-<tbody>
-<tr><td class="mark">;</td><td class="num">6,021</td><td class="num">3</td><td class="num">under 0.1%</td></tr>
-<tr><td class="mark">,</td><td class="num">3,787</td><td class="num">670</td><td class="num">18%</td></tr>
-<tr><td class="mark">.</td><td class="num">3,373</td><td class="num">1,178</td><td class="num">35%</td></tr>
-<tr><td class="mark">?</td><td class="num">275</td><td class="num">74</td><td class="num">27%</td></tr>
-<tr><td class="mark">!</td><td class="num">28</td><td class="num">8</td><td class="num">29%</td></tr>
-<tr><td class="mark">...</td><td class="num">38</td><td class="num">2</td><td class="num">5%</td></tr>
-</tbody>
-</table>
-<p class="data-compare-note">The two ellipses in the corrected text both shorten a quotation. The colon, which was removed from this series earlier, fell from 9,727 to 184.</p>
+<p>The comparison table is at the top of this page, in the note on the data.</p>
 <p>The marks that fell furthest are the ones code uses most. The first dataset recorded Claude writing code as much as Claude writing language, and the difference between the two sets of numbers is part of what this series shows.</p>
 </div>
 <div class="highlight-box">
